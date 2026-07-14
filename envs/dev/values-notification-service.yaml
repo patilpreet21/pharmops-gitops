@@ -58,7 +58,7 @@ configmap:
   SMTP_HOST: "smtp.example.com"
   SMTP_PORT: "587"
   EMAIL_FROM: "noreply-dev@example.com"
-  DB_HOST: <RDS_ENDPOINT>
+  DB_HOST: pharma-dev-postgres.cyrgci8km1up.us-east-1.rds.amazonaws.com
 
 envFrom:
   - secretRef:
