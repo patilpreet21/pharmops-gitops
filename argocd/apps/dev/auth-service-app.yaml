@@ -13,7 +13,7 @@ spec:
   project: pharma
 
   source:
-    repoURL: https://github.com/<YOUR_GITHUB_USERNAME>/pharmops-gitops.git
+    repoURL: https://github.com/patilpreeet21/pharmops-gitops.git
     targetRevision: HEAD
     path: helm-charts
     helm:
