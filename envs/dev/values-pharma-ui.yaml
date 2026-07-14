@@ -3,7 +3,7 @@ replicaCount: 1
 fullnameOverride: pharma-ui
 
 image:
-  repository: <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/pharma-ui
+  repository: 136783539446.dkr.ecr.us-east-1.amazonaws.com/pharma-ui
   tag: v1.0.0
   pullPolicy: Always
 
